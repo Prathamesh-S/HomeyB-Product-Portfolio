@@ -1,0 +1,15 @@
+# Local and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private or generated material
+.env
+.env.*
+*.apk
+*.aab
+*.jks
+*.keystore
+google-services.json
+service-account*.json
+

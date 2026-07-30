@@ -1,0 +1,11 @@
+Requirement_ID,Business_Need,Requirement,Acceptance_Evidence,Test_ID,Status
+LOC-01,Location privacy,Display no exact coordinates,UI and public-data inspection,UAT-02,Implemented
+LOC-02,Correct local context,Use one confirmed location for discovery and posting,Launch/movement/foreground tests,UAT-03,Implemented
+NEAR-01,Relevant discovery,Return only fresh visible users inside radius,Boundary and stale-user tests,UAT-04,Implemented
+HIGH-01,Reliable local publishing,Preserve draft and classify failures,Posting failure scenarios,UAT-05,Partially implemented
+CONN-01,Consent-based messaging,Create private chat only after acceptance,Request/accept/decline tests,UAT-06,Implemented
+SAFE-01,Prevent unwanted contact,Apply blocking in both directions,Block regression test,UAT-07,Implemented
+DATA-01,Appropriate retention,Expire content based on type,Expiry validation,UAT-08,Implemented
+MET-01,Measure product value,Track activation/usefulness/reliability events,Analytics event inspection,UAT-09,Planned
+COST-01,Sustainable operation,Bound discovery and presence operations,Cost dashboard/load test,UAT-10,Partially implemented
+

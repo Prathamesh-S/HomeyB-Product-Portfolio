@@ -1,0 +1,12 @@
+Test_ID,Scenario,Precondition,Steps,Expected_Result,Priority
+UAT-01,First launch,Fresh install,"Open; sign in; view explanation; grant location",Presence confirms and local surfaces load without exact coordinates,P0
+UAT-02,Location denied,Fresh install,"Deny location; open Nearby",Clear limitation and settings recovery are shown,P0
+UAT-03,Home-to-office movement,Signed in with permission,"Confirm at A; move/simulate B; foreground app",One new confirmed location drives Nearby Hives Buzz and Highlights,P0
+UAT-04,Nearby radius boundary,Two controlled users,"Place users inside/outside radius; refresh",Only eligible in-radius fresh visible users appear,P0
+UAT-05,Highlight posting failure,Authenticated user,"Create draft; cause stale location/cooldown/network failure; submit",Draft remains and error guidance matches cause,P0
+UAT-06,Connection consent,Two users,"Send; decline; resend; accept; open chat",Chat exists only after acceptance and only participants can access,P0
+UAT-07,Block behavior,Two connected users,"Block user; inspect discovery and chat",Both-direction discovery and communication access are removed,P0
+UAT-08,Content expiry,Seed dated content,"Advance/test expiry policy; query feed",Expired content is unavailable according to type,P1
+UAT-09,Analytics coverage,Debug analytics enabled,"Complete onboarding/post/response journeys",Required funnel events fire once with no raw coordinates,P1
+UAT-10,Cost guardrail,Load-test environment,"Run empty/normal/dense discovery patterns",Requests and reads remain within agreed per-user limits,P1
+
