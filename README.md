@@ -1,10 +1,25 @@
-# HomeyB — Product Management & Business Analysis Portfolio
+# Prathamesh Sable — Product Management & Business Analysis Portfolio
+
+This recruiter-facing portfolio presents two working Android products—**HomeyB** and **Parky**—and the product management, business analysis, technical delivery, and operational judgement demonstrated through them.
+
+**Best fit roles:** Associate Product Manager · Technical Business Analyst · Product Operations Analyst · Product Associate · Implementation / Functional Analyst
+
+| Product | Problem addressed | My role | Evidence |
+| --- | --- | --- | --- |
+| **HomeyB** | Privacy-aware hyperlocal discovery and communication | Co-Founder & Product Lead | [Case study](case-study/HomeyB_Case_Study.md) · [PRD](artifacts/Product_Brief_and_PRD.md) · [Requirements](artifacts/User_Stories_and_Acceptance_Criteria.md) · [UAT](artifacts/UAT_Plan_and_Test_Cases.csv) |
+| **Parky** | Remembering a parked vehicle without accounts, cloud storage, or mandatory maps | Independent Product Builder | [Case study](portfolio/Parky_Case_Study.md) · [Full product repository](https://github.com/Prathamesh-S/Parky) |
+
+For a capability-by-capability view, see the [skills evidence matrix](portfolio/Skills_Evidence_Matrix.md).
+
+---
+
+## HomeyB
 
 HomeyB is a privacy-aware hyperlocal Android product that helps people discover nearby users, ask location-relevant questions, share timely updates, and continue useful interactions through mutual consent.
 
 I took the product from an ambiguous opportunity—how can people safely communicate with others around them right now?—to a defined MVP and functioning Android prototype. This repository presents selected product-management and business-analysis work behind that journey.
 
-> This is a portfolio-stage independent project. The application source code, backend configuration, and production environment are maintained in a private repository.
+> HomeyB is a jointly owned, early-stage product. I lead product definition and technical execution; my co-founder contributes feature input, physical-device testing, release validation, and Play Console coordination. Source code, backend configuration, and production credentials are maintained separately from this public evidence repository.
 
 ## Product demo
 
@@ -27,7 +42,7 @@ HomeyB explores a temporary social layer centered on a user's approximate presen
 
 ## My role
 
-Solo product owner and builder, covering:
+Co-Founder & Product Lead, covering:
 
 - problem framing and product strategy;
 - target users, jobs-to-be-done, and user journeys;
@@ -36,6 +51,8 @@ Solo product owner and builder, covering:
 - privacy, safety, abuse-prevention, and retention decisions;
 - functional investigation, UAT design, and release validation;
 - product metrics, experiment design, scale, and cost analysis.
+
+My co-founder contributed feature suggestions, multi-device testing, defect feedback, release validation, and developer-account coordination. This portfolio describes my own work and does not imply that every contribution was completed alone.
 
 ## Product surfaces
 
@@ -70,6 +87,14 @@ The evidence did not support navigation as the primary cause. The stronger findi
 
 HomeyB is a functioning portfolio-stage prototype. Informal testing revealed real usability and synchronization issues, but the project has not completed a statistically meaningful beta or measured production retention, revenue, or product-market fit. Proposed metrics and outcomes are identified as targets, not achieved results.
 
+## Parky at a glance
+
+Parky is an offline-first Android parking-memory app designed around one explicit save, transparent GPS accuracy, optional human-readable clues, and compass-based return guidance. It requires no account, backend, analytics, advertising, or mandatory map SDK.
+
+I independently took Parky from problem framing and JTBD through MVP definition, requirements, prioritisation, implementation, physical-device validation, and release preparation. Key decisions included explicit save over unreliable automatic detection, honest uncertainty over false precision, compass-first guidance over an embedded map, and local-only storage over cloud convenience.
+
+[Read the Parky case study](portfolio/Parky_Case_Study.md) or [open the full Parky repository](https://github.com/Prathamesh-S/Parky).
+
 ## Next validation milestone
 
 - Conduct 8–12 discovery interviews.
@@ -81,4 +106,3 @@ HomeyB is a functioning portfolio-stage prototype. Informal testing revealed rea
 ## Repository boundary
 
 This repository intentionally contains no application source code, APK, secrets, signing material, Firebase configuration, precise user location, or production user data.
-

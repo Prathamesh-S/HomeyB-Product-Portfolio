@@ -8,7 +8,7 @@ HomeyB explores a temporary, privacy-aware social layer centered on a user’s a
 
 ## My role
 
-Solo product owner and builder: problem framing, MVP definition, user journeys, requirements, prioritization, interaction decisions, privacy and safety rules, solution analysis, testing, issue investigation, analytics design, and release coordination.
+Co-Founder & Product Lead: problem framing, MVP definition, user journeys, requirements, prioritization, interaction decisions, privacy and safety rules, solution analysis, technical execution, issue investigation, analytics design, and release coordination. My co-founder contributed feature input, physical-device testing, defect feedback, release validation, and Play Console coordination.
 
 ## Problem statement
 
@@ -83,4 +83,3 @@ The result is a functioning portfolio-stage Android product with a coherent MVP,
 ## Limits and next step
 
 The prototype does not claim product-market fit, paying customers, or measured retention. The next responsible step is 8–12 discovery interviews, five usability sessions, and a two-week 30–50 person closed beta in one bounded environment.
-
