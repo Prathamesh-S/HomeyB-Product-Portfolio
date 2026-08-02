@@ -1,19 +1,4 @@
-# Prathamesh Sable — Product Management & Business Analysis Portfolio
-
-This recruiter-facing portfolio presents two working Android products—**HomeyB** and **Parky**—and the product management, business analysis, technical delivery, and operational judgement demonstrated through them.
-
-**Best fit roles:** Associate Product Manager · Technical Business Analyst · Product Operations Analyst · Product Associate · Implementation / Functional Analyst
-
-| Product | Problem addressed | My role | Evidence |
-| --- | --- | --- | --- |
-| **HomeyB** | Privacy-aware hyperlocal discovery and communication | Co-Founder & Product Lead | [Case study](case-study/HomeyB_Case_Study.md) · [PRD](artifacts/Product_Brief_and_PRD.md) · [Requirements](artifacts/User_Stories_and_Acceptance_Criteria.md) · [UAT](artifacts/UAT_Plan_and_Test_Cases.csv) |
-| **Parky** | Remembering a parked vehicle without accounts, cloud storage, or mandatory maps | Independent Product Builder | [Case study](portfolio/Parky_Case_Study.md) · [Full product repository](https://github.com/Prathamesh-S/Parky) |
-
-For a capability-by-capability view, see the [skills evidence matrix](portfolio/Skills_Evidence_Matrix.md).
-
----
-
-## HomeyB
+# HomeyB — Product Management & Business Analysis Portfolio
 
 HomeyB is a privacy-aware hyperlocal Android product that helps people discover nearby users, ask location-relevant questions, share timely updates, and continue useful interactions through mutual consent.
 
@@ -86,14 +71,6 @@ The evidence did not support navigation as the primary cause. The stronger findi
 ## Honest validation status
 
 HomeyB is a functioning portfolio-stage prototype. Informal testing revealed real usability and synchronization issues, but the project has not completed a statistically meaningful beta or measured production retention, revenue, or product-market fit. Proposed metrics and outcomes are identified as targets, not achieved results.
-
-## Parky at a glance
-
-Parky is an offline-first Android parking-memory app designed around one explicit save, transparent GPS accuracy, optional human-readable clues, and compass-based return guidance. It requires no account, backend, analytics, advertising, or mandatory map SDK.
-
-I independently took Parky from problem framing and JTBD through MVP definition, requirements, prioritisation, implementation, physical-device validation, and release preparation. Key decisions included explicit save over unreliable automatic detection, honest uncertainty over false precision, compass-first guidance over an embedded map, and local-only storage over cloud convenience.
-
-[Read the Parky case study](portfolio/Parky_Case_Study.md) or [open the full Parky repository](https://github.com/Prathamesh-S/Parky).
 
 ## Next validation milestone
 
